@@ -1,0 +1,56 @@
+.test-redirect-page {
+    min-height: 100vh;
+    background: var(--ivory-white);
+    padding: 2rem;
+}
+
+.test-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.test-container h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--charcoal-black);
+}
+
+.debug-info {
+    background: var(--light-gray);
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    margin-bottom: 2rem;
+}
+
+.debug-info h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: var(--rose-gold);
+}
+
+.debug-info pre {
+    background: white;
+    padding: 1rem;
+    border-radius: var(--radius-sm);
+    overflow-x: auto;
+    font-size: 0.9rem;
+}
+
+.debug-info p {
+    font-size: 1.1rem;
+    margin: 0.5rem 0;
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.actions button {
+    width: 100%;
+}

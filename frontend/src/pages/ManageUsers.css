@@ -1,0 +1,125 @@
+.manage-users-page {
+    min-height: 100vh;
+    background: var(--ivory-white);
+}
+
+.manage-users-main {
+    padding: 2rem 0;
+}
+
+.user-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--radius-sm);
+    border: 2px solid var(--medium-gray);
+    background: white;
+    color: var(--charcoal-black);
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+    border-color: var(--rose-gold);
+    color: var(--rose-gold);
+}
+
+.filter-btn.active {
+    background: linear-gradient(135deg, var(--rose-gold), var(--soft-gold));
+    color: white;
+    border-color: transparent;
+}
+
+.users-table-container {
+    background: white;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+}
+
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.users-table thead {
+    background: linear-gradient(135deg, var(--rose-gold), var(--soft-gold));
+    color: white;
+}
+
+.users-table th {
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.users-table td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--light-gray);
+}
+
+.users-table tbody tr:hover {
+    background: var(--light-gray);
+}
+
+.users-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.role-badge {
+    display: inline-block;
+    padding: 0.4rem 0.8rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.role-badge.buyer {
+    background: #E3F2FD;
+    color: #1976D2;
+}
+
+.role-badge.seller {
+    background: #FFF3E0;
+    color: #F57C00;
+}
+
+.no-data {
+    text-align: center;
+    padding: 3rem !important;
+    color: var(--dark-gray);
+    font-style: italic;
+}
+
+@media (max-width: 768px) {
+    .users-table-container {
+        overflow-x: auto;
+    }
+
+    .users-table {
+        min-width: 600px;
+    }
+
+    .filter-buttons {
+        flex-direction: column;
+    }
+
+    .filter-btn {
+        width: 100%;
+    }
+}

@@ -1,0 +1,169 @@
+.signup-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #FAF9F6 0%, #F5E6E8 100%);
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.animation-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.girl-character {
+    position: absolute;
+    left: 20%;
+    top: 30%;
+}
+
+.girl-character img {
+    width: 200px;
+    height: auto;
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.1));
+}
+
+.accessory-box {
+    position: absolute;
+    right: 25%;
+    top: 35%;
+    perspective: 1000px;
+}
+
+.box-lid img {
+    width: 150px;
+    height: auto;
+    transform-origin: bottom;
+}
+
+.sparkles {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 3rem;
+    animation: sparkle 2s infinite;
+}
+
+@keyframes sparkle {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: translateX(-50%) scale(1);
+    }
+
+    50% {
+        opacity: 0.5;
+        transform: translateX(-50%) scale(1.2);
+    }
+}
+
+.signup-form-container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 500px;
+}
+
+.signup-card {
+    background: white;
+    border-radius: 20px;
+    padding: 3rem;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.signup-card h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    color: var(--dark-gray);
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+}
+
+.role-selector {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    background: var(--light-gray);
+    padding: 0.5rem;
+    border-radius: var(--radius-md);
+}
+
+.role-btn {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    background: transparent;
+    border: none;
+    border-radius: var(--radius-sm);
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--dark-gray);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.role-btn:hover {
+    background: white;
+}
+
+.role-btn.active {
+    background: linear-gradient(135deg, var(--rose-gold), var(--soft-gold));
+    color: white;
+    box-shadow: var(--shadow-sm);
+}
+
+
+.btn-full {
+    width: 100%;
+    margin-top: 1rem;
+    padding: 14px;
+    font-size: 1.1rem;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 1.5rem;
+    color: var(--dark-gray);
+}
+
+.login-link a {
+    color: var(--rose-gold);
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.login-link a:hover {
+    color: var(--soft-gold);
+}
+
+@media (max-width: 768px) {
+    .signup-card {
+        padding: 2rem;
+    }
+
+    .signup-card h1 {
+        font-size: 2rem;
+    }
+
+    .girl-character,
+    .accessory-box {
+        display: none;
+    }
+}
